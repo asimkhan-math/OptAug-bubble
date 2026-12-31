@@ -28,7 +28,8 @@ OURS = ROOT / 'datasets/ours'
 
 INK, INK2, GRID, AXIS = '#191919', '#666666', '#e7e7e7', '#c2c2c2'
 S1, S2, S3 = '#257de0', '#f47230', '#00b894'
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 8, 'axes.edgecolor': AXIS, 'axes.labelcolor': INK2,
+W, FS = 6.5, 8.5  # width (in) and text size (pt) at the printed size; AIP asks for labels of at least 8 pt
+plt.rcParams.update({'font.family': ['Arial', 'DejaVu Sans'], 'font.size': FS, 'axes.titlesize': FS, 'axes.edgecolor': AXIS, 'axes.labelcolor': INK2,
                      'xtick.color': INK2, 'ytick.color': INK2, 'axes.spines.top': False, 'axes.spines.right': False,
                      'axes.linewidth': 0.8, 'lines.linewidth': 2, 'pdf.fonttype': 42})
 
@@ -50,7 +51,7 @@ def profile_ring(rho, radii, levels, w=0.04):
 
 
 def fig_optics():
-    fig, ax = plt.subplots(1, 2, figsize=(6.8, 2.9))
+    fig, ax = plt.subplots(1, 2, figsize=(W, 3.2))
     b = np.linspace(0, 1, 1001)
     bt = b[b < 1 / O.N_REL]
     D = np.degrees(2 * (np.arcsin(O.N_REL * bt) - np.arcsin(bt)))
@@ -65,7 +66,7 @@ def fig_optics():
         a.text(0.02, th + 2, f'θ = {th}°', color=INK2)
     a.set_xlim(0, 1); a.set_ylim(0, 90)
     a.set_xlabel('normalized impact parameter b'); a.set_ylabel('ray deviation D(b) (degrees)')
-    a.set_title('(a) deviation of a transmitted ray', loc='left', color=INK, fontsize=8)
+    a.set_title('(a) deviation of a transmitted ray', loc='left', color=INK)
     a.grid(axis='y', color=GRID, lw=0.6); a.set_axisbelow(True)
 
     a = ax[1]
@@ -78,10 +79,10 @@ def fig_optics():
            ls=(0, (4, 2)), label='ring control (one random draw)')
     a.set_xlim(0, 1.25); a.set_ylim(0, 1.05)
     a.set_xlabel('normalized image radius ρ'); a.set_ylabel('transmittance T(ρ)')
-    a.set_title('(b) radial transmittance profiles', loc='left', color=INK, fontsize=8)
-    a.legend(frameon=False, fontsize=7, loc='upper center', bbox_to_anchor=(0.5, -0.24), ncol=2, labelcolor=INK2)
+    a.set_title('(b) radial transmittance profiles', loc='left', color=INK)
     a.grid(axis='y', color=GRID, lw=0.6); a.set_axisbelow(True)
-    fig.tight_layout()
+    fig.legend(*a.get_legend_handles_labels(), frameon=False, fontsize=FS, loc='lower center', ncol=2, labelcolor=INK2)
+    fig.tight_layout(pad=.4, w_pad=1.5, rect=(0, .2, 1, 1))
     fig.savefig(FIG / 'fig_optics.pdf'); fig.savefig(FIG / 'fig_optics.png', dpi=200)
 
 

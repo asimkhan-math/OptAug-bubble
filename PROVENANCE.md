@@ -52,7 +52,7 @@ calculations are unchanged.
 | `ablations/bubblebench_eval.py` | `9148db18db0191f7` | `f8039069797bfceb` | dataset path; comparison with the frozen hashes removed, because several of those files were edited for the release |
 | `ablations/BUBBLEBENCH_freeze.json` | `67453dc63f544e3b` | `2ba71cc8e717d69b` | dataset paths; the hashes are those of the study |
 | `ablations/pilot_optaug_eval.py` | `276cd4c980bff93d` | `ee736e90262906c4` | imports from `evalcore`; dataset paths |
-| `ablations/paper_figs.py` | `666cb2e5ac1c6bd6` | `7ea0a26f791a171d` | dataset and output paths |
+| `ablations/paper_figs.py` | `7001b3557086c561` | `d1f5d937fd9a52b7` | dataset and output paths; line endings |
 | `ablations/probe_crossdomain.py` | `0f128dfe7b93e949` | `84cd4d41c4973cac` | imports from `evalcore`, class `V5S` moved there; dataset paths |
 | `ablations/regroup_split.py` | `4426c6b9539bf86f` | `86be98c74ceb9790` | example paths in the docstring |
 | `data/optaug/stills_train.txt` | `666fcd1096dd90f2` | `a2d7ab43c56e7519` | absolute paths made relative; same images, same order |
@@ -68,6 +68,7 @@ calculations are unchanged.
   hash `925b6852d5104cfe` (final comparison) was not kept as a separate file; the protocols record that its outputs for the released modes equal those of the later versions.
 - The hash that a protocol lists for itself belongs to the text before the log entry that contains it, so it differs from the hash of the released file.
 - `train.py`, `models/yolo.py` and `utils/loss.py` were extended in the development copy by experiments that were switched off in all runs of this study. The release contains the original v7.0 files.
+- `ablations/paper_figs.py` and `ablations/paper_figs_rev.py` were updated on 2026-12-31, after all analyses: larger text and a new layout of the figures. The plotted data are unchanged.
 - Training logs are not included, because they contain local paths. `opt.yaml`, `hyp.yaml` and `results.csv` of all 160 YOLOv5s runs are included.
 
 ## Checks of the release
