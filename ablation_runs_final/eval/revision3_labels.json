@@ -1,0 +1,226 @@
+{
+ "source": {
+  "bubbles": 2500,
+  "center": [
+   1.026,
+   0.854,
+   1.245
+  ],
+  "periphery": [
+   0.298,
+   0.148,
+   0.497
+  ],
+  "center minus periphery": [
+   0.739,
+   0.433,
+   0.974
+  ],
+  "share center minus periphery > 0.1": 0.976,
+  "IoU label vs dark region": [
+   0.858,
+   0.703,
+   0.942
+  ],
+  "size of dark region / label": [
+   1.018,
+   0.921,
+   1.094
+  ],
+  "share IoU < 0.75": 0.173,
+  "share IoU < 0.9": 0.688,
+  "n IoU": 2500
+ },
+ "source, K as used": {
+  "bubbles": 2500,
+  "center": [
+   0.408,
+   0.203,
+   0.588
+  ],
+  "periphery": [
+   0.287,
+   0.112,
+   0.43
+  ],
+  "center minus periphery": [
+   0.126,
+   0.036,
+   0.233
+  ],
+  "share center minus periphery > 0.1": 0.608,
+  "IoU label vs dark region": [
+   0.973,
+   0.941,
+   0.989
+  ],
+  "size of dark region / label": [
+   0.998,
+   0.986,
+   1.011
+  ],
+  "share IoU < 0.75": 0.0,
+  "share IoU < 0.9": 0.001,
+  "n IoU": 2500
+ },
+ "source, K with alpha 0": {
+  "bubbles": 2500,
+  "center": [
+   0.278,
+   0.083,
+   0.478
+  ],
+  "periphery": [
+   0.27,
+   0.08,
+   0.455
+  ],
+  "center minus periphery": [
+   0.004,
+   0.0,
+   0.043
+  ],
+  "share center minus periphery > 0.1": 0.014,
+  "IoU label vs dark region": [
+   0.977,
+   0.947,
+   0.99
+  ],
+  "size of dark region / label": [
+   0.998,
+   0.988,
+   1.009
+  ],
+  "share IoU < 0.75": 0.0,
+  "share IoU < 0.9": 0.0,
+  "n IoU": 2500
+ },
+ "T1": {
+  "bubbles": 5577,
+  "center": [
+   0.882,
+   0.733,
+   0.991
+  ],
+  "periphery": [
+   0.762,
+   0.619,
+   0.911
+  ],
+  "center minus periphery": [
+   0.098,
+   -0.061,
+   0.322
+  ],
+  "share center minus periphery > 0.1": 0.493,
+  "IoU label vs dark region": [
+   0.691,
+   0.516,
+   0.851
+  ],
+  "size of dark region / label": [
+   1.017,
+   0.828,
+   1.17
+  ],
+  "share IoU < 0.75": 0.671,
+  "share IoU < 0.9": 0.972,
+  "n IoU": 4906
+ },
+ "T2": {
+  "bubbles": 2021,
+  "center": [
+   0.646,
+   0.248,
+   0.91
+  ],
+  "periphery": [
+   0.147,
+   0.027,
+   0.329
+  ],
+  "center minus periphery": [
+   0.45,
+   0.076,
+   0.824
+  ],
+  "share center minus periphery > 0.1": 0.879,
+  "IoU label vs dark region": [
+   0.943,
+   0.864,
+   0.985
+  ],
+  "size of dark region / label": [
+   1.025,
+   0.995,
+   1.072
+  ],
+  "share IoU < 0.75": 0.012,
+  "share IoU < 0.9": 0.206,
+  "n IoU": 2021
+ },
+ "G": {
+  "bubbles": 1191,
+  "center": [
+   0.844,
+   0.669,
+   0.986
+  ],
+  "periphery": [
+   0.172,
+   0.106,
+   0.301
+  ],
+  "center minus periphery": [
+   0.681,
+   0.411,
+   0.802
+  ],
+  "share center minus periphery > 0.1": 0.976,
+  "IoU label vs dark region": [
+   0.932,
+   0.769,
+   0.976
+  ],
+  "size of dark region / label": [
+   1.029,
+   0.998,
+   1.116
+  ],
+  "share IoU < 0.75": 0.087,
+  "share IoU < 0.9": 0.317,
+  "n IoU": 1191
+ },
+ "C": {
+  "bubbles": 6089,
+  "center": [
+   0.129,
+   0.09,
+   0.232
+  ],
+  "periphery": [
+   0.14,
+   0.086,
+   0.394
+  ],
+  "center minus periphery": [
+   -0.025,
+   -0.154,
+   0.03
+  ],
+  "share center minus periphery > 0.1": 0.004,
+  "IoU label vs dark region": [
+   0.878,
+   0.744,
+   0.957
+  ],
+  "size of dark region / label": [
+   0.972,
+   0.889,
+   1.053
+  ],
+  "share IoU < 0.75": 0.11,
+  "share IoU < 0.9": 0.608,
+  "n IoU": 6088
+ }
+}

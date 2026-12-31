@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+type: software
+title: "OPTAUG: instance-level attenuation augmentation for bubble detection"
+license: GPL-3.0-only
+authors:
+  - name: "Asim Ullah Muhammad"
+  - name: "Shen Jihong"
+  - name: "Wang Shujuan"
+  - name: "Qiao Shouxu"
+  - name: "Yaqoob Raffay"
+  - name: "Awais Khan"
+preferred-citation:
+  type: unpublished
+  title: "Instance-Level Attenuation Augmentation for Cross-Setup Bubble Detection in Shadowgraph Images"
+  year: 2026
+  authors:
+    - name: "Asim Ullah Muhammad"
+    - name: "Shen Jihong"
+    - name: "Wang Shujuan"
+    - name: "Qiao Shouxu"
+    - name: "Yaqoob Raffay"
+    - name: "Awais Khan"

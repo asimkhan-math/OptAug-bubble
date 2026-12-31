@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.cache
+# data, weights, records and new outputs
+/datasets/*
+!/datasets/README.md
+*.pt
+*.pth
+*.pkl
+*.zip
+runs/
+figs/
+events.out.tfevents.*
+ablation_runs*/logs/
+ablation_runs*/*/weights/

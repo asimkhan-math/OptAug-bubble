@@ -1,0 +1,5 @@
+path: .
+train: data/optaug/stills_train.txt
+val: data/optaug/stills_val.txt
+nc: 1
+names: ['bubble']

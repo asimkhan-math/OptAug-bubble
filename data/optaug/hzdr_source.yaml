@@ -1,0 +1,6 @@
+# HZDR as the training source (SECOND_SOURCE_protocol.md). The HZDR test split is not listed and not used.
+path: datasets/hzdr
+train: images/train
+val: images/val
+nc: 1
+names: ['bubble']

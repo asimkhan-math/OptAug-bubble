@@ -1,0 +1,105 @@
+{
+ "R4a stills": {
+  "images": 300,
+  "canvas p90 dev %": [
+   2.12,
+   1.53,
+   5.24
+  ],
+  "largest box / width %": [
+   19.14,
+   19.23,
+   27.34
+  ],
+  "0.8": {
+   "signed %": [
+    4.02,
+    2.77,
+    9.53
+   ],
+   "abs %": [
+    4.31,
+    2.9,
+    9.53
+   ],
+   "share of pixels off by >10%": [
+    11.0,
+    1.27,
+    30.25
+   ]
+  },
+  "1.2": {
+   "signed %": [
+    5.0,
+    3.35,
+    10.59
+   ],
+   "abs %": [
+    5.0,
+    3.35,
+    10.59
+   ],
+   "share of pixels off by >10%": [
+    13.43,
+    1.47,
+    36.09
+   ]
+  },
+  "1.6": {
+   "signed %": [
+    5.67,
+    3.82,
+    11.89
+   ],
+   "abs %": [
+    5.67,
+    3.82,
+    11.89
+   ],
+   "share of pixels off by >10%": [
+    15.99,
+    2.39,
+    45.01
+   ]
+  }
+ },
+ "R3 clipping": {
+  "bubbles": 2092,
+  "share with support beyond region (>0.1% of backlight)": 0.25621414913957935,
+  "share >1%": 0.1782982791586998,
+  "share >5%": 0.09177820267686425,
+  "median, p95, max lost attenuation %": [
+   0.0,
+   8.53,
+   32.93
+  ]
+ },
+ "R4b mosaic": {
+  "images": 194,
+  "largest box / width %": [
+   19.05,
+   17.41,
+   28.62
+  ],
+  "0.8 vs 1.2, mean abs diff in boxes, % of 255": [
+   0.88,
+   0.68,
+   1.86
+  ],
+  "1.2 vs 1.2, mean abs diff in boxes, % of 255": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "1.6 vs 1.2, mean abs diff in boxes, % of 255": [
+   0.71,
+   0.54,
+   1.51
+  ]
+ },
+ "not rendered (training images after mosaic)": {
+  "boxes": 2655,
+  "narrower than 6 px %": 0.94,
+  "touching the border %": 20.26
+ }
+}

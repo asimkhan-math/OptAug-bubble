@@ -1,0 +1,33 @@
+OPTAUG
+Copyright (C) 2026 the authors of the paper (see CITATION.cff)
+Licensed under the GNU General Public License, version 3 (LICENSE).
+
+This work is a modified version of YOLOv5 v7.0 and contains ports of three published augmentations.
+
+1. YOLOv5 v7.0, https://github.com/ultralytics/yolov5/tree/v7.0
+   Copyright Ultralytics. GNU General Public License, version 3.
+   Modified files:
+     utils/dataloaders.py  2026-12-21  four lines added: hook for utils/optaug.py
+     utils/plots.py        2026-12-08  two lines: getbbox instead of getsize, for Pillow 10 and later
+     requirements.txt      2026-12-25  setuptools<81, pytest and one comment
+   All other files under models/, utils/ and data/hyps/, data/coco128.yaml, train.py, val.py, detect.py, export.py and
+   hubconf.py are byte-identical to v7.0. Parts of v7.0 that the study does not use were left out.
+
+2. PhysAug, https://github.com/startracker0/PhysAug (mmdet/datasets/transforms/physaug_l.py)
+   Copyright 2018-2023 OpenMMLab. Apache License 2.0 (LICENSES/Apache-2.0.txt).
+   Rewritten in NumPy as physaug() in utils/optaug.py.
+
+3. PASTA, https://github.com/prithv1/mmdetection (mmdet/datasets/pipelines/transforms.py)
+   Copyright 2018-2023 OpenMMLab. Apache License 2.0 (LICENSES/Apache-2.0.txt).
+   Rewritten in NumPy as pasta() in utils/optaug.py.
+
+4. OA-Mix, the augmentation of OA-DG, https://github.com/WoojuLee24/OA-DG (commit ba6d86e;
+   mmdet/datasets/pipelines/oa_mix.py, bbox_augmentation.py, augmix.py)
+   GNU General Public License, version 3 (LICENSE).
+   Rewritten 2026-12-26 for gray images as utils/oamix.py. The saliency function follows
+   staticSaliencySpectralResidual.cpp of OpenCV contrib.
+
+5. D-FINE, https://github.com/Peterande/D-FINE (commit c09540b)
+   Apache License 2.0 (LICENSES/Apache-2.0.txt).
+   The code is not included. ablations/dfine_train.py imports it from a separate copy. The D-FINE-S checkpoints in
+   weights_dfine_s.zip were trained from the COCO weights published by its authors.
